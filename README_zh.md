@@ -10,6 +10,8 @@
 **Imago Portrait Prompt** 是一个开源的 TypeScript 人像摄影 Prompt 构建器。
 它提供整理好的关键词库和稳定的拼接规则，方便在项目中快速生成一致的提示词。
 
+> 💡 **生产环境应用**：本库为 [**Imago**](https://github.com/tenngoxars/Imago) 提供 Prompt 生成能力 — 一个全栈开源 AI 人像生成器。
+
 ## 核心特性
 
 - **🎯 结构化 Prompt 构建**：基于类型化参数，按稳定顺序拼接提示词。

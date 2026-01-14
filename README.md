@@ -10,6 +10,8 @@
 **Imago Portrait Prompt** is an open-source TypeScript prompt builder for portrait photography.
 It provides curated keyword dictionaries and a deterministic builder for consistent prompt output.
 
+> 💡 **Used in Production**: This library powers the prompt generation in [**Imago**](https://github.com/tenngoxars/Imago) – a full-stack open source AI portrait generator.
+
 ## Key Features
 
 - **🎯 Structured Prompt Builder**: Assemble prompts from typed options with a stable ordering.
